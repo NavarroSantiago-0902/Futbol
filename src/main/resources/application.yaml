@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: Futbol
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/futbol
+    username: root
+    password: abby2025
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate:
+        "[format_sql]": true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1/RealMadrid
+
+logging:
+  level:
+    "[org.springframework]": INFO
+
+security:
+  jwt:
+    secret: CCmmdXzd8pJeR4WCgZ2uuAJ06ZlNBFGhzc5hFgJYx6uGHlls2irPK9dSCorKJ9yhjixCn0n0kGo84S/SNrbzjA==
+    expiration: 6000000
