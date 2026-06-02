@@ -24,5 +24,5 @@ public class PlayerResultRequestDTO {
 
     @NotNull(message = "Los pases son obligatorios")
     @Positive(message = "Los pases deben ser mayor a 0")
-    private int passes;
+    private Integer passes;
 }

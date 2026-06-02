@@ -18,12 +18,12 @@ public class TrainingRequestDTO {
     
     @NotNull(message = "El número de semana es obligatorio")
     @Positive(message = "El número de semana debe ser mayor a 0")
-    private int weekNumber;
+    private Integer weekNumber;
 
     @NotNull(message = "El número de sesión es obligatorio")
     @Min(value = 1, message = "El número de sesión mínimo es 1")
     @Max(value = 3, message = "El número de sesión máximo es 3")
-    private int sessionNumber;
+    private Integer sessionNumber;
 
     @NotEmpty(message = "Debe incluir al menos un jugador")
     private List<PlayerResultRequestDTO> results;
