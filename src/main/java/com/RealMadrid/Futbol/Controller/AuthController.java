@@ -25,12 +25,22 @@ public class AuthController {
     
     private final AuthService authService;
 
+    /**
+     * Registra un nuevo usuario. Verifica si el nombre de usuario ya existe, encripta la contraseña y guarda el usuario en la base de datos.
+     * @param request
+     * @return
+     */
     @PostMapping("/register")
     public ResponseEntity<String> register(@Valid @RequestBody LoginRequestDTO request) {
         authService.register(request);
         return ResponseEntity.ok("Usuario registrado exitosamente");
     }
 
+    /**
+     * Realiza el login de un usuario. Verifica si el usuario existe, compara la contraseña encriptada y genera un token JWT si las credenciales son correctas.
+     * @param request
+     * @return
+     */
     @PostMapping("/login")
     public ResponseEntity<LoginResponseDTO> login(@Valid @RequestBody LoginRequestDTO request) {
         return ResponseEntity.ok(authService.login(request));

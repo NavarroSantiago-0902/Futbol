@@ -19,6 +19,9 @@ import lombok.extern.log4j.Log4j2;
 @Log4j2
 public class JwtUtil {
     
+    /**
+     * Utilidad para generar y validar tokens JWT. La clave secreta y la expiración se configuran en application.properties. Permite generar un token a partir del username, validar un token y extraer cualquier campo del token (como el username).
+     */
     @Value("${security.jwt.secret}")
     private String secret;
 

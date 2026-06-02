@@ -19,6 +19,14 @@ public class JwtValidationFilter extends OncePerRequestFilter {
 
     private final JwtUtil jwtUtil;
 
+    /**
+     * Filtro que se ejecuta en cada solicitud a los endpoints protegidos. Verifica que el header Authorization esté presente y tenga un token Bearer, valida el token y extrae el username. Si el token es válido, permite que la solicitud continúe; si no, devuelve un error 401 con un mensaje de error en formato JSON.
+     * @param request
+     * @param response
+     * @param filterChain
+     * @throws IOException
+     * @throws ServletException
+     */
     @Override
 
         protected void doFilterInternal (HttpServletRequest request, HttpServletResponse response, FilterChain filterChain) throws IOException, ServletException {
