@@ -23,10 +23,10 @@ public class Training {
     private Long id;
 
     @Column(nullable = false)
-    private int weekNumber;
+    private Integer weekNumber;
 
     @Column(nullable = false)
-    private int sessionNumber;
+    private Integer sessionNumber;
 
     @Column(nullable = false)
     private LocalDateTime createdDay;
