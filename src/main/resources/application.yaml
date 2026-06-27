@@ -3,9 +3,9 @@ spring:
     name: Futbol
 
   datasource:
-    url: jdbc:mysql://localhost:3306/Futbol5
+    url: jdbc:mysql://root:TzmOfaWnLTLqeaIDErnXsofADOCYYwlQ@reseau.proxy.rlwy.net:15421/railway
     username: root
-    password: abby2025
+    password: TzmOfaWnLTLqeaIDErnXsofADOCYYwlQ
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
